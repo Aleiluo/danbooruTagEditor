@@ -336,9 +336,6 @@ class WorkingFlow:
         # 使用动态的方法使得储存的冗余信息尽可能少
         if page < 0:
             page = 0
-        if page == self.wf_cur_page:
-            # 前后页码一致，不对更改存储表格内容
-            pass
         elif page > self.wf_cur_page:
             # 增页：先增页再保存
             while page > len(self.wf_spaceinfo) - 1:

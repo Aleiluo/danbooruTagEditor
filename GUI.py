@@ -12,8 +12,9 @@ from scripts.WorkingFlow import WorkingFlow
 from scripts.TagCompleter import TagCompleter
 from scripts.BatchOperator import BatchOperator
 
-# TODO：两个table之间的比例可以改变
-# TODO：移除无用的复制粘贴列表，换做过滤器和批量增删
+# TODO：添加打开txt文档功能
+# TODO：添加工作流软键盘功能
+
 
 
 class LoadMainWindow(QMainWindow):
